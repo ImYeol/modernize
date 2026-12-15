@@ -1,0 +1,80 @@
+{
+ "form_labels": [
+  "Subject",
+  "Your Name",
+  "Your Email",
+  "Purpose",
+  "Body"
+ ],
+ "form_fields": [
+  {
+   "name": "subject",
+   "kind": "text",
+   "required": true,
+   "value": null
+  },
+  {
+   "name": "your_name",
+   "kind": "text",
+   "required": true,
+   "value": null
+  },
+  {
+   "name": "your_email",
+   "kind": "email",
+   "required": true,
+   "value": "you@example.com"
+  },
+  {
+   "name": "purpose",
+   "kind": "select",
+   "required": false,
+   "options": [
+    "Comment",
+    "Question",
+    "Feedback"
+   ]
+  },
+  {
+   "name": "body",
+   "kind": "textarea",
+   "required": true
+  },
+  {
+   "name": null,
+   "kind": "submit",
+   "required": false,
+   "value": null
+  }
+ ],
+ "after_send": {
+  "status": 200,
+  "chain": [],
+  "title": "Wagtail demo bakery Contact Us",
+  "text": [
+   "Home",
+   "Thanks!",
+   "We've received your message and will get back to you shortly."
+  ]
+ },
+ "submission": {
+  "added": 1,
+  "form_data": {
+   "subject": "Test subject",
+   "your_name": "Tester",
+   "your_email": "tester@example.com",
+   "purpose": "Question",
+   "body": "Hello bakery"
+  }
+ },
+ "mail": [
+  {
+   "to": [
+    "us@example.com"
+   ],
+   "from": "you@example.com",
+   "subject": "Contact message from Wagtail Demo site",
+   "body": "Subject: Test subject\nYour Name: Tester\nYour Email: tester@example.com\nPurpose: Question\nBody: Hello bakery"
+  }
+ ]
+}
